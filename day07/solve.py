@@ -112,6 +112,7 @@ def dfs(v: str, memo=None, trace=None):
 shovel = dfs("SHOVEL")
 print("SHOVEL: %d,%d" % (round(shovel[0]), round(shovel[1])))
 
+# just DFS will cannot determine X as all of the variables are complicatedly entangled
 print(dfs("X")) # none
 names = set()
 for v, _, _ in value:
